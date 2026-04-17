@@ -1,0 +1,10 @@
+# agent
+.claude
+.agents
+
+# skills
+skills-lock.json
+
+# rust
+target/
+Cargo.lock
